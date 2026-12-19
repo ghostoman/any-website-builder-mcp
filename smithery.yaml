@@ -1,0 +1,20 @@
+# Smithery: stdio bridge to the hosted Any Website Builder MCP server.
+# The remote endpoint https://anywebsitebuilder.app/mcp can also be added directly.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      awbMcpKey:
+        type: string
+        title: Any Website Builder MCP key
+        description: Free key from anywebsitebuilder.app → Account → Plan → MCP (starts with awb_mcp_). Optional for browsing tools and pricing.
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/any-website-builder-mcp.mjs'],
+      env: config.awbMcpKey ? { AWB_MCP_TOKEN: config.awbMcpKey } : {}
+    })
+  exampleConfig:
+    awbMcpKey: awb_mcp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

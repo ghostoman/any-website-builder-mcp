@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ghostoman/any-website-builder",
+  "title": "Any Website Builder",
+  "description": "Build, edit, preview, share and publish responsive websites from a plain-language brief.",
+  "version": "1.0.0",
+  "websiteUrl": "https://anywebsitebuilder.app",
+  "repository": {
+    "url": "https://github.com/ghostoman/any-website-builder-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anywebsitebuilder.app/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your free Any Website Builder MCP key> (anywebsitebuilder.app → Account → Plan → MCP). Tool discovery and get_pricing work without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

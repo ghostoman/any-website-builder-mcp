@@ -1,0 +1,25 @@
+{
+  "name": "any-website-builder-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Any Website Builder: build, edit, preview, share, publish and export responsive websites from plain-language briefs in Claude, Cursor, VS Code and other AI assistants.",
+  "type": "module",
+  "bin": {
+    "any-website-builder-mcp": "bin/any-website-builder-mcp.mjs"
+  },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "website-builder", "ai-website-builder", "landing-page", "portfolio", "online-store", "no-code", "claude", "cursor"],
+  "homepage": "https://anywebsitebuilder.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghostoman/any-website-builder-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ghostoman/any-website-builder-mcp/issues"
+  },
+  "author": "Serhii Dovhyi (https://anywebsitebuilder.app)",
+  "license": "MIT",
+  "mcpName": "io.github.ghostoman/any-website-builder"
+}
